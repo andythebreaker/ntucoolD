@@ -1,0 +1,53 @@
+:root {
+  color-scheme: light;
+  font-family: "Segoe UI", "Noto Sans", Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  padding: 16px;
+  background: #f6f7fb;
+  color: #1b1f24;
+}
+
+main {
+  background: #ffffff;
+  border: 1px solid #e3e6ee;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 8px 0;
+  font-size: 20px;
+}
+
+#meta {
+  margin: 0 0 12px 0;
+  font-size: 12px;
+  color: #4c566a;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+th,
+td {
+  text-align: left;
+  border-bottom: 1px solid #eef1f6;
+  padding: 6px 8px;
+  vertical-align: top;
+}
+
+a {
+  color: #1d4ed8;
+  text-decoration: none;
+  word-break: break-all;
+}
+
+a:hover {
+  text-decoration: underline;
+}

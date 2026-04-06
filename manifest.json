@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "NTU Cool Link Picker",
+  "version": "1.0.0",
+  "description": "Collects links from .unpinned-discussions-v2__wrapper on cool.ntu.edu.tw.",
+  "permissions": ["activeTab", "scripting", "storage"],
+  "host_permissions": ["https://cool.ntu.edu.tw/*"],
+  "action": {
+    "default_title": "Collect Discussion Links"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
